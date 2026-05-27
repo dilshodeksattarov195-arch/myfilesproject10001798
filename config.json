@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "orderdncrypt",
+        "uuid": 12204824,
+        "checksum": "l2cxl"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
